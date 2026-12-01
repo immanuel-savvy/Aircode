@@ -1,0 +1,5 @@
+interface Named:
+  name: string
+;
+
+declare fn normalize(value: string): string;

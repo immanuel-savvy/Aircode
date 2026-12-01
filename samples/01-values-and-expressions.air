@@ -1,0 +1,31 @@
+// Primitive values, arrays, twains, property access, indexing, and operators.
+name = "Ada"
+visits = 3
+temperature = 21.5
+is_open = true
+not_ready = false
+no_value = void
+
+scores = [visits, 8, 13]
+profile = {name: name, visits: visits, active: is_open}
+
+next_visit = visits + 1
+previous_visit = visits - 1
+double_visits = visits * 2
+half_visits = visits / 2
+remainder = visits % 2
+squared_visits = visits ** 2
+is_guest = visits != 0
+is_veteran = visits >= 3
+first_score = scores[0]
+profile_name = profile.name
+upper_name = name.upper(124, "ab")
+score_count = scores.len()
+
+display(name)
+display(next_visit)
+display(first_score)
+display(profile_name)
+display(upper_name)
+display(score_count)
+assert(is_veteran)

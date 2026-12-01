@@ -1,0 +1,58 @@
+let reserved_words = [
+  // Error
+  "ZeroDivisionError",
+  "MathError",
+  "SyntaxError",
+  "ValueError",
+  "RuntimeError",
+  "CompileError",
+  "KeyError",
+  "AssertionError",
+
+  "String",
+  "Number",
+  "Twain",
+  "Boolean",
+  "Array",
+  "display",
+  "twain",
+  'spawn',
+  'typeof',
+  'instanceof',
+
+  "exit",
+  "super",
+  // "local",
+  // "remote",
+  // 'servers',
+  "net",
+  'store',
+  'hash',
+  'import',
+  'retrieve',
+  'assert',
+  'env',
+  'query',
+  'wait',
+  // 'listen',
+  // 'emit',
+  // Adm
+  // 'UI',
+
+  'List',
+  "Div",
+  "Text",
+  "Form",
+  "Scroll",
+  "Button",
+  "Text_btn",
+  "Image",
+  "Video",
+  "Audio"
+  // "render",
+  // "Navigation",
+  // "Screen",
+  // "navigate",
+];
+
+export default reserved_words;

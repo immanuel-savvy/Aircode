@@ -1,0 +1,6 @@
+import type Named, normalize from "./07-declaration-types.d.airc"
+import normalize from "./07-runtime.air"
+
+fn normalized_name(value: Named): string:
+  return normalize(value.name)
+;

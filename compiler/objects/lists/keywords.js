@@ -1,0 +1,25 @@
+let keywords = [
+  "if",
+  "else",
+  "break",
+  "continue",
+  "else if",
+  "while",
+  "for",
+  "fn",
+  "as",
+  "class",
+  "return",
+  "import",
+  "from",
+  "void",
+  "true",
+  "false",
+  "try",
+  "catch",
+  "raise",
+  'static',
+  'internal',
+];
+
+export default keywords;

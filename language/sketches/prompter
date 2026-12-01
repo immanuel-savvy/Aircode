@@ -1,0 +1,43 @@
+The Prompt Agent works thus;
+
+The Subject is the instance object,
+the objects are the methods,
+
+the prompt is the query,
+and the arguments, and return properties are to be normalised back from the prompter.
+
+
+// The Prompter object takes user, event/callback, and data
+
+// The user is "who is asking",
+// The stage is conversation state,
+// Data is contextual information
+
+When a .prompt is called on an instance object, 
+the object's __prompt__ operator is invoked
+
+That operator is used to preset the attending agent.
+
+A quick Example.
+The object instance is a Product.
+class Product:
+  fn __init__():
+
+  ;
+
+  fn __prompt__(str, payload):
+    // payload -> user, event, data
+    // str -> user query prompt
+
+    // it uses llm to determine the necessary tool aka method 
+    // in the object to respond with
+    tool = llm.determine_tool(str, this)
+
+    if (['buy', 'sell', 'get_price'].includes(tool.name)){
+      if( this.store.owner == payload.user):
+
+      ;
+    }
+
+  ;
+;

@@ -1,0 +1,17 @@
+interface Describable:
+  name: string
+  fn describe(): string
+;
+
+class Person():
+  name: string = "Ada"
+  fn describe(): string: 
+    return "A person"
+  ;
+;
+
+fn describe(value: Describable): string:
+  return value.describe()
+;
+
+result: string = describe(Person())

@@ -1,0 +1,7 @@
+cars = Array.prompt('vehicles made in zimbabwe')
+
+# This is suppose to filter the entries in Array that are cars, and made in zimbabwe.
+
+vehicles = [ferari, lamboghinni, remc, toyota, lexus, mercedes-benz]
+
+vehicles.prompt('Which ever one I can afford', context=[])

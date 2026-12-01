@@ -1,0 +1,18 @@
+// Typed Aircode is checked before it is lowered to regular Aircode.
+
+fn normalize_count(value: number): number:
+  if (value < 0):
+    return 0
+  ;
+  return value
+;
+
+fn count_label(count: number): string:
+  if (count == 1):
+    return "one"
+  ;
+  return "many"
+;
+
+normalized: number = normalize_count(3)
+label: string = count_label(normalized)

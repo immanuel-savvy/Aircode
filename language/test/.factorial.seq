@@ -1,0 +1,19 @@
+@/language/test/factorial
+
+@/language/test/factorial/factorial
+exec {"executable":"number","location":"Accounts/initiator/language/test/factorial/factorial/_03a36dbf04e5048f4fb31553431d2f147e89091","arguments":{"argv":[{"static_value":0,"position":0}],"argc":1}}
+exec {"executable":"__equal__","location":"Accounts/initiator/language/test/factorial/factorial/_2c19eda0fd7f9b8c479f08017ca3ee1f74cddb3","arguments":["Accounts/initiator/language/test/factorial/factorial/n","Accounts/initiator/language/test/factorial/factorial/_03a36dbf04e5048f4fb31553431d2f147e89091"]}
+exec {"executable":"condition","location":"Accounts/initiator/language/test/factorial/factorial/c0a06fc6d5522746bf1517eb2b107337198feb11","arguments":["Accounts/initiator/language/test/factorial/factorial/_2c19eda0fd7f9b8c479f08017ca3ee1f74cddb3",{"static_value":2,"position":1}]}
+exec {"executable":"number","location":"Accounts/initiator/language/test/factorial/factorial/c287401b7358488f5c4525c6af287a5ac0d862a4","arguments":{"argv":[{"static_value":1,"position":0}],"argc":1}}
+ret "Accounts/initiator/language/test/factorial/factorial/c287401b7358488f5c4525c6af287a5ac0d862a4"
+exec {"executable":"number","location":"Accounts/initiator/language/test/factorial/factorial/_40bf26163c6c453efaf165bd6c9f8b030be481b","arguments":{"argv":[{"static_value":1,"position":0}],"argc":1}}
+exec {"executable":"__subtract__","location":"Accounts/initiator/language/test/factorial/factorial/_3b1e50f921d599764c166b340ebb37137cdfb1b","arguments":["Accounts/initiator/language/test/factorial/factorial/n","Accounts/initiator/language/test/factorial/factorial/_40bf26163c6c453efaf165bd6c9f8b030be481b"]}
+exec {"executable":"Accounts/initiator/language/test/factorial/factorial","location":"Accounts/initiator/language/test/factorial/factorial/d8f862281cfc669b7edbc1464a5b96f30adbfb85","arguments":{"argv":[{"address":"Accounts/initiator/language/test/factorial/factorial/_3b1e50f921d599764c166b340ebb37137cdfb1b","position":0}],"argc":1}}
+exec {"executable":"__multiply__","location":"Accounts/initiator/language/test/factorial/factorial/_1307dddbbcd399f063a99649c31d87071e2931d","arguments":["Accounts/initiator/language/test/factorial/factorial/n","Accounts/initiator/language/test/factorial/factorial/d8f862281cfc669b7edbc1464a5b96f30adbfb85"]}
+ret "Accounts/initiator/language/test/factorial/factorial/_1307dddbbcd399f063a99649c31d87071e2931d"
+$config_flag
+{"type":"function","__address__":"Accounts/initiator/language/test/factorial/factorial","real_address":"Accounts/initiator/language/test/factorial/factorial","globe":"Accounts/initiator/language/test/factorial","identifiers":["n","c0a06fc6d5522746bf1517eb2b107337198feb11"],"name":"factorial","parameters":[{"name":"n","address":"Accounts/initiator/Datatypes/Void","position":0}]}
+;
+
+
+;

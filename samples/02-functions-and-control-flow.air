@@ -1,0 +1,57 @@
+fn at_least(value, lower):
+  if (value < lower):
+    return lower
+  else:
+    return value
+  ;
+;
+
+fn sum_below(limit):
+  total = 0
+  index = 0
+
+  while (index < limit):
+    total = total + index
+    index = index + 1
+  ;
+
+  return total
+;
+
+fn first_even(limit):
+  for (index = 0; index < limit; index = index + 1):
+    if (index % 2 == 0):
+      return index
+    ;
+  ;
+
+  return void
+;
+
+fn sum_without_two(limit):
+  total = 0
+
+  for (index = 0; index < limit; index = index + 1):
+    if (index == 2):
+      continue
+    ;
+    if (index > 5):
+      break
+    ;
+    total = total + index
+  ;
+
+  return total
+;
+
+total = 0
+
+for (index = 0; index < 5; index += 1):
+  total += index
+;
+
+display(at_least(12, 10))
+display(sum_below(5))
+display(first_even(10))
+display(sum_without_two(10))
+display(total)

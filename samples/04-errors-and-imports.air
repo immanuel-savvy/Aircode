@@ -1,0 +1,19 @@
+import at_least, sum_below from "./02-functions-and-control-flow.air"
+
+fn safe_ratio(numerator, denominator):
+  try:
+    if (denominator == 0):
+      raise ZeroDivisionError("denominator must not be zero")
+    else:
+      result = numerator / denominator
+    ;
+  catch (ZeroDivisionError) as problem:
+    display(problem)
+    result = 0
+  ;
+  return result
+;
+
+display(at_least(sum_below(4), 0))
+display(safe_ratio(12, 3))
+display(safe_ratio(12, 0))

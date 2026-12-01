@@ -1,0 +1,30 @@
+class Counter():
+  value = 0
+  static created = 0
+
+  fn __init__(start):
+    this.value = start
+    Counter.created = Counter.created + 1
+  ;
+
+  fn increment(step):
+    this.value = this.value + step
+    return this.value
+  ;
+;
+
+class LoudCounter(Counter):
+  fn __init__(start):
+    super(start)
+    this.value = start
+  ;
+
+  fn announce(wer, ddf, saa):
+    display("counter updated")
+    return this.value
+  ;
+;
+
+counter = LoudCounter(4)
+counter.increment(3)
+counter.announce()

@@ -1,0 +1,21 @@
+@/language/test/program
+exec {"executable":"number","location":"Accounts/initiator/language/test/program/_2c79b1a7df742160df5a49ea3d29f744fbec706","arguments":{"argv":[{"static_value":1,"position":0}],"argc":1}}
+exec {"executable":"number","location":"Accounts/initiator/language/test/program/ae2ca3864f9934225537fdb23bd975d637f11649","arguments":{"argv":[{"static_value":2,"position":0}],"argc":1}}
+exec {"executable":"number","location":"Accounts/initiator/language/test/program/ca12d8a107b50a51bc5b95285644c16357a60fbb","arguments":{"argv":[{"static_value":3,"position":0}],"argc":1}}
+exec {"executable":"array","location":"Accounts/initiator/language/test/program/d8d4431068f85b4340e9eb8108ccc83bbabf54bf","arguments":{"argv":[{"static_value":["Accounts/initiator/language/test/program/_2c79b1a7df742160df5a49ea3d29f744fbec706","Accounts/initiator/language/test/program/ae2ca3864f9934225537fdb23bd975d637f11649","Accounts/initiator/language/test/program/ca12d8a107b50a51bc5b95285644c16357a60fbb"],"position":0}],"argc":1}}
+exec {"executable":"assign","location":"Accounts/initiator/language/test/program/x","arguments":["Accounts/initiator/language/test/program/d8d4431068f85b4340e9eb8108ccc83bbabf54bf"]}
+
+@/language/test/program/doub
+exec {"executable":"number","location":"Accounts/initiator/language/test/program/doub/_926e31834476d1aebc7d8864559a059f81c1cf8","arguments":{"argv":[{"static_value":2,"position":0}],"argc":1}}
+exec {"executable":"__multiply__","location":"Accounts/initiator/language/test/program/doub/_53a01c8a4b6e916aabdbce129015aed8d22cd4d","arguments":["Accounts/initiator/language/test/program/doub/n","Accounts/initiator/language/test/program/doub/_926e31834476d1aebc7d8864559a059f81c1cf8"]}
+ret "Accounts/initiator/language/test/program/doub/_53a01c8a4b6e916aabdbce129015aed8d22cd4d"
+$config_flag
+{"type":"function","__address__":"Accounts/initiator/language/test/program/doub","real_address":"Accounts/initiator/language/test/program/doub","globe":"Accounts/initiator/language/test/program","identifiers":["n"],"name":"doub","parameters":[{"name":"n","address":"Accounts/initiator/Datatypes/Void","position":0}]}
+;
+
+
+exec {"executable":"string","location":"Accounts/initiator/language/test/program/_02fd437503770a15e7cbd8373aa5c953c1fdfac","arguments":{"argv":[{"static_value":"map","position":0}],"argc":1}}
+exec {"executable":"get","location":"Accounts/initiator/language/test/program/_4a8042db8a54dacac04be71803f2c84a80487c5","arguments":[{"name":"obj","address":"Accounts/initiator/language/test/program/x"},{"name":"prop","address":"Accounts/initiator/language/test/program/_02fd437503770a15e7cbd8373aa5c953c1fdfac"}]}
+exec {"executable":"Accounts/initiator/language/test/program/_4a8042db8a54dacac04be71803f2c84a80487c5","location":"Accounts/initiator/language/test/program/_4a8042db8a54dacac04be71803f2c84a80487c5","arguments":{"argv":[{"address":"Accounts/initiator/language/test/program/doub","position":0}],"argc":1}}
+exec {"executable":"display","location":"Accounts/initiator/language/test/program/ab45322b7102b0104269855abaf3fa6a5b041c2b","arguments":{"argv":[{"address":"Accounts/initiator/language/test/program/_4a8042db8a54dacac04be71803f2c84a80487c5","position":0}],"argc":1}}
+;
